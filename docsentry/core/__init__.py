@@ -1,0 +1,1 @@
+"""DocSentry core configuration package."""
