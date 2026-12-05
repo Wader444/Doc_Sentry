@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!docsentry/
+!docsentry/**
+!sample_repo/
+!sample_repo/**
+**/__pycache__/
